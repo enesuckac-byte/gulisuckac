@@ -1,0 +1,31 @@
+<svg width="1400" height="1750" viewBox="0 0 1400 1750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="1750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F4F4F5"/>
+    </linearGradient>
+    <radialGradient id="r1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 340) rotate(45) scale(820 820)">
+      <stop stop-color="#000" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="r2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1120 560) rotate(45) scale(880 880)">
+      <stop stop-color="#000" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="1750" rx="96" fill="url(#bg)"/>
+  <rect width="1400" height="1750" rx="96" fill="url(#r1)"/>
+  <rect width="1400" height="1750" rx="96" fill="url(#r2)"/>
+
+  <rect x="90" y="90" width="1220" height="1570" rx="78" fill="#fff" stroke="#000" stroke-opacity="0.08"/>
+
+  <path d="M460 420c20-76 88-132 170-132h140c82 0 150 56 170 132l30 110c10 38-18 74-57 74H487c-39 0-67-36-57-74l30-110Z" fill="#000" fill-opacity="0.04"/>
+  <path d="M540 290c0-44 36-80 80-80h160c44 0 80 36 80 80v120c0 44-36 80-80 80H620c-44 0-80-36-80-80V290Z" fill="#000" fill-opacity="0.03"/>
+
+  <circle cx="700" cy="1180" r="250" fill="#000" fill-opacity="0.03"/>
+  <path d="M610 1140h180" stroke="#000" stroke-opacity="0.22" stroke-width="18" stroke-linecap="round"/>
+  <path d="M700 1050v280" stroke="#000" stroke-opacity="0.22" stroke-width="18" stroke-linecap="round"/>
+
+  <path d="M280 1520h840" stroke="#000" stroke-opacity="0.10" stroke-width="16" stroke-linecap="round"/>
+  <path d="M380 1580h640" stroke="#000" stroke-opacity="0.08" stroke-width="16" stroke-linecap="round"/>
+</svg>
